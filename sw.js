@@ -1,7 +1,7 @@
 // 산성 서비스 워커. tools/build-web.mjs 가 __VERSION__ 을 바꿔 넣는다.
 // 규칙: 게임 파일(index.html)은 이 판 저장본(설치 때 받음), 아이콘·manifest·글꼴은 '저장본 먼저'.
 // 새 판은 바로 바꾸지 않고 기다리다가(waiting), 게임 안 '새 판으로 열기'를 누르면 skipWaiting 한다(판 중간에 바뀌지 않게).
-const VERSION = "20261223-55a8c2cdc8";
+const VERSION = "20261223-09af07722b";
 const CACHE = "sanseong-" + VERSION;
 const FONT_CACHE = "sanseong-fonts-v1";
 const ART_CACHE = "sanseong-art-v1"; // 요청 56: 그림 저장본(art/img·intro·paint 는 주소의 ?v=, art/pack 은 파일 이름의 해시가 바뀌면 새로 받음). 판이 바뀌어도 이어 쓴다. index.html 의 Net 도 같은 이름을 쓴다
